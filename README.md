@@ -8,18 +8,25 @@
 
 I am a **Trainee Software Engineer (Intern) at SYGEN**, passionate about building scalable web applications and desktop solutions. I focus on backend stability, frontend UX, and writing clean, testable code.
 
-* **Education:** Undergraduate | Professional Developer Diploma Holder
-* **Current Role:** Trainee Software Engineer @ SYGEN
-* **Focus:** Backend Development (Spring Boot, Laravel), Modern Frontend (React, Next.js), and Integration Testing
+- **Education:** Undergraduate | Professional Developer Diploma Holder
+- **Current Role:** Trainee Software Engineer @ SYGEN
+- **Focus:** Backend Development (Spring Boot, Laravel), Modern Frontend (React, Next.js), and Integration Testing
 
 ---
 
 ## Tech Stack
 
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,react,nextjs,laravel,django,tauri,js,php,html,css,mysql,supabase,postman,docker,git" />
+    <img src="https://skillicons.dev/icons?i=java,spring,react,nextjs,laravel,django,flutter,tauri,js,php,html,css,mysql,supabase,postman,docker,git,figma&perline=9" alt="Tech Stack Icons" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Gemini_API-0d1117?style=for-the-badge&logo=googlegemini&logoColor=39FF14" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=39FF14" alt="Ollama" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-0d1117?style=for-the-badge&logo=githubcopilot&logoColor=39FF14" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Antigravity-0d1117?style=for-the-badge&logoColor=39FF14" alt="Antigravity" />
 </p>
 
 ---
@@ -39,8 +46,8 @@ I am a **Trainee Software Engineer (Intern) at SYGEN**, passionate about buildin
 
 ## Connect with Me
 
-* **LinkedIn:** [Ravindu Buddhika](https://linkedin.com/in/ravindu-buddika-48a761369)
-* **Email:** 05ravindubuddhika@gmail.com
+- **LinkedIn:** [Ravindu Buddhika](https://linkedin.com/in/ravindu-buddhika-48a761369)
+- **Email:** 05ravindubuddhika@gmail.com
 
 ---
 
