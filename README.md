@@ -25,9 +25,9 @@ I am a **Trainee Software Engineer (Intern) at SYGEN**, passionate about buildin
 <p align="center">
   <img src="./assets/antigravity.svg" width="48" height="48" alt="Antigravity" />
   &nbsp;
-  <img src="./assets/gemini.svg" width="48" height="48" alt="Gemini API" />
-  &nbsp;
   <img src="./assets/ollama.svg" width="48" height="48" alt="Ollama" />
+  &nbsp;
+  <img src="./assets/gemini.svg" width="48" height="48" alt="Gemini API" />
   &nbsp;
   <img src="./assets/github.svg" width="48" height="48" alt="GitHub" />
 </p>
