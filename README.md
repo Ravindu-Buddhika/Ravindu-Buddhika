@@ -23,10 +23,13 @@ I am a **Trainee Software Engineer (Intern) at SYGEN**, passionate about buildin
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Gemini_API-0d1117?style=for-the-badge&logo=googlegemini&logoColor=39FF14" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=39FF14" alt="Ollama" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-0d1117?style=for-the-badge&logo=githubcopilot&logoColor=39FF14" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Antigravity-0d1117?style=for-the-badge&logoColor=39FF14" alt="Antigravity" />
+  <img src="./assets/antigravity.svg" width="48" height="48" alt="Antigravity" />
+  &nbsp;
+  <img src="./assets/gemini.svg" width="48" height="48" alt="Gemini API" />
+  &nbsp;
+  <img src="./assets/ollama.svg" width="48" height="48" alt="Ollama" />
+  &nbsp;
+  <img src="./assets/github.svg" width="48" height="48" alt="GitHub" />
 </p>
 
 ---
