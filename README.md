@@ -10,7 +10,7 @@ I am a **Trainee Software Engineer (Intern) at SYGEN**, passionate about buildin
 
 - **Education:** Undergraduate | Professional Developer Diploma Holder
 - **Current Role:** Trainee Software Engineer @ SYGEN
-- **Focus:** Backend Development (Spring Boot, Laravel), Modern Frontend (React, Next.js), and Integration Testing
+- **Focus:** Backend Development (Spring Boot), Modern Frontend (React, Next.js), and Integration Testing
 
 ---
 
